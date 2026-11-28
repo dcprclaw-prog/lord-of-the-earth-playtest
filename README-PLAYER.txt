@@ -1,9 +1,15 @@
 LORD OF THE EARTH
 Chapter One: The Crisis of Nibiru
 Chapter Two: The House of Shimti
+Chapter Three: Growth of Civilization
+Chapter Four: Enlil's Measures
+Chapter Five: Adaptation and Rebellion
+Chapter Six: Forbidden Unions
+Chapter Seven: The Coming of the Flood
+Chapter Eight: Survival and Departure
 
-An early build. Chapter One is about half an hour, Chapter Two a little
-less.
+An early build. Chapter One is about half an hour, Chapters Two and Three
+a little less, and each chapter after that about a quarter of an hour.
 
 
 TO PLAY
@@ -14,15 +20,17 @@ TO PLAY
   because it is a test build. "More info" then "Run anyway".
 
   Start with Chapter One. When it ends it offers to continue into Chapter
-  Two, and what you did in the first carries into the second. Chapter Two
-  can also be started on its own from the main menu.
+  Two, and what you did in the first carries into the second; each chapter
+  continues into the next the same way, to the end of Chapter Eight. Every
+  chapter can also be started on its own from the main menu.
 
 
 THE CONTROLS ARE IN THE GAME
 
   The first screen after you start Chapter One lists them. You can bring it
-  back at any time with the "Keys" button, top right. Chapter Two is played
-  the same way, on the same map.
+  back at any time with the "Keys" button, top right. Every chapter is played
+  the same way, on the same map; from Chapter Three there is a third place,
+  which "Travel" (or Tab) reaches like the other two.
 
 
 WHAT WE NEED FROM YOU
