@@ -27,10 +27,20 @@ TO PLAY
 
 THE CONTROLS ARE IN THE GAME
 
-  The first screen after you start Chapter One lists them. You can bring it
-  back at any time with the "Keys" button, top right. Every chapter is played
-  the same way, on the same map; from Chapter Three there is a third place,
-  which "Travel" (or Tab) reaches like the other two.
+  Chapter One opens on its story. When that has been told, a screen lists
+  the controls; you can bring it back at any time with the "Keys" button,
+  top right. Every chapter is played the same way, on the same map; from
+  Chapter Three there is a third place, which "Travel" (or Tab) reaches
+  like the other two.
+
+  Space pauses, 1 2 3 set the speed, the mouse wheel zooms. Settings (Escape)
+  has the camera's speed and how far out it goes.
+
+
+WHERE THE STORY IS FROM
+
+  The clay tablets of Sumer and Babylon, and the oldest stories of the flood.
+  "The tablets", on the main menu, says which part is from where.
 
 
 WHAT WE NEED FROM YOU
