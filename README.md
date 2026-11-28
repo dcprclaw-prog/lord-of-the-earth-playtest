@@ -13,7 +13,7 @@ A single-player colony game for Windows. This is an early test build with eight 
 
 ## Download
 
-**[Download the latest build](../../releases/latest)** — one zip, about 350 MB. Under
+**[Download the latest build](../../releases/latest)** — one zip, about 370 MB. Under
 "Assets", click the file ending in `.zip` (not "Source code").
 
 ## To play
@@ -26,7 +26,8 @@ A single-player colony game for Windows. This is an early test build with eight 
    way, to the end of Chapter Eight. Every chapter can also be started on its own from the
    main menu.
 
-Chapter One opens on its story. When that has been told, a screen lists the controls, and
+Chapter One opens on a short film (click or Space goes on, Escape skips it) and then its
+story. When that has been told, a screen lists the controls, and
 the "Keys" button, top right, brings it back. Space pauses, 1 2 3 set the speed, Tab travels,
 the mouse wheel zooms; Settings (Escape) has the camera's speed and how far out it goes.
 Every chapter is played the same way, on the same map; from Chapter Three there is a third

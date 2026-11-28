@@ -27,7 +27,8 @@ TO PLAY
 
 THE CONTROLS ARE IN THE GAME
 
-  Chapter One opens on its story. When that has been told, a screen lists
+  Chapter One opens on a short film (click or Space goes on, Escape skips
+  it) and then its story. When that has been told, a screen lists
   the controls; you can bring it back at any time with the "Keys" button,
   top right. Every chapter is played the same way, on the same map; from
   Chapter Three there is a third place, which "Travel" (or Tab) reaches
