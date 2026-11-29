@@ -36,6 +36,9 @@ place, which "Travel" (or Tab) reaches like the other two.
 The story is from the clay tablets of Sumer and Babylon and the oldest stories of the flood.
 "The tablets", on the main menu, names them.
 
+Lord of the Earth is made by Angry Ant Studios, a very small development team that has been
+working day and night to build it.
+
 ## What we need from you
 
 Play it without asking anyone anything. If you get stuck, stay stuck: that is the single
