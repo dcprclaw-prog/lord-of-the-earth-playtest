@@ -13,7 +13,7 @@ A single-player colony game for Windows. This is an early test build with eight 
 
 ## Download
 
-**[Download the latest build](../../releases/latest)** — one zip, about 370 MB. Under
+**[Download the latest build](../../releases/latest)** — one zip, about 770 MB. Under
 "Assets", click the file ending in `.zip` (not "Source code").
 
 ## To play
